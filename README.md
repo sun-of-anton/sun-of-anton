@@ -150,9 +150,9 @@ Built a knowledge-gap analysis tool with competency data and spider-graph visual
 ### 📝 Latest activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#54](https://github.com/fleethacker-data-crucible/Shellback/pull/54) in [fleethacker-data-crucible/Shellback](https://github.com/fleethacker-data-crucible/Shellback)
-2. 🎉 Merged PR [#14](https://github.com/sun-of-anton/sun-of-anton/pull/14) in [sun-of-anton/sun-of-anton](https://github.com/sun-of-anton/sun-of-anton)
-3. 💪 Opened PR [#14](https://github.com/sun-of-anton/sun-of-anton/pull/14) in [sun-of-anton/sun-of-anton](https://github.com/sun-of-anton/sun-of-anton)
+1. ❌ Closed PR [#18](https://github.com/fleethacker-data-crucible/Lazarette-Lite/pull/18) in [fleethacker-data-crucible/Lazarette-Lite](https://github.com/fleethacker-data-crucible/Lazarette-Lite)
+2. 🗣 Commented on [#18](https://github.com/fleethacker-data-crucible/Lazarette-Lite/pull/18#issuecomment-7468836599) in [fleethacker-data-crucible/Lazarette-Lite](https://github.com/fleethacker-data-crucible/Lazarette-Lite)
+3. 🎉 Merged PR [#54](https://github.com/fleethacker-data-crucible/Shellback/pull/54) in [fleethacker-data-crucible/Shellback](https://github.com/fleethacker-data-crucible/Shellback)
 <!--END_SECTION:activity-->
 
 ---
